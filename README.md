@@ -58,8 +58,7 @@ A modular ETL pipeline built with Python to extract, transform, and store electr
 
 I'm looking for a **500-hour internship (FCT) starting in February 2027** as part of my studies, preferably in data engineering, Python backend development, or process automation.
 
-I'm available to relocate to Madrid or its metropolitan area and am open to on-site, hybrid, and remote opportunities.
-
+I'm available to relocate and work on-site or in a hybrid setting.
 ---
 
 ### 📬 Contact
