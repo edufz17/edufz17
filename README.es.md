@@ -1,37 +1,42 @@
 # Eduardo Fernández Zarza
 
-🌐 [English version](https://github.com/edufz17/edufz17/blob/main/README.md) | 💼 [Portfolio](https://edufz17.github.io/portfolio/)
+**Desarrollador Python | Ingeniería de Datos y Backend**
 
-**Estudiante de DAM | Orientado a Ingeniería de Datos**  
-Python · SQL · ETL · Pandas · PostgreSQL
+Python · SQL · ETL · APIs REST · PostgreSQL · Docker
+
+🌐 [English version](https://github.com/edufz17/edufz17/blob/main/README.md) | 💼 [Portfolio](https://edufz17.github.io/portfolio/) | [LinkedIn](https://www.linkedin.com/in/eduardo-fernandez17/)
 
 ---
 
 ### 💻 Sobre mí
 
-Soy estudiante de segundo curso de **Desarrollo de Aplicaciones Multiplataforma (DAM)** y actualmente estoy orientando mi formación y mis proyectos personales hacia la **ingeniería de datos**.
+Soy desarrollador Python y estudiante de segundo curso de **Desarrollo de Aplicaciones Multiplataforma (DAM)**, con especial interés en la ingeniería de datos, el desarrollo backend y la integración de servicios.
 
-Paralelamente a mis estudios, he estado desarrollando conocimientos prácticos en Python, SQL y procesamiento de datos, con especial interés en la construcción de pipelines ETL, la integración de APIs y la automatización de procesos.
+Me interesa diseñar sistemas que abarquen todo el ciclo de vida de los datos, desde su extracción, validación y transformación hasta su almacenamiento y exposición mediante APIs. Mis proyectos personales se centran en el desarrollo de pipelines de datos fiables, la integración de servicios y la automatización de procesos con Python.
 
-Mis estudios previos de ingeniería mecánica reforzaron mi pensamiento analítico y mi capacidad para resolver problemas, habilidades que ahora aplico al desarrollo de software y a mis proyectos relacionados con datos.
-
-Mi objetivo es continuar especializándome en **ingeniería de datos, integración de sistemas y automatización**, adquiriendo experiencia práctica en entornos profesionales.
+Mis estudios previos de ingeniería mecánica me han aportado una sólida base matemática y una mentalidad analítica que aplico a la resolución de problemas y al desarrollo de software.
 
 ---
 
 ### 📊 Proyecto destacado
 
-**[REE Energy Prices ETL](https://github.com/edufz17/PipelineETL)**  
-*Proyecto personal de ingeniería de datos*
+#### [PipelineETL | Mercado eléctrico español](https://github.com/edufz17/PipelineETL)
 
-Pipeline ETL modular desarrollado con **Python, Pandas, PostgreSQL y Docker Compose** para procesar información del mercado eléctrico español.
+Pipeline ETL modular desarrollado en Python para la extracción, transformación y almacenamiento de precios de la electricidad del mercado eléctrico español.
 
-- **Extracción:** Obtención de datos del mercado eléctrico mediante la API REST pública de Red Eléctrica.
-- **Transformación:** Limpieza y validación de registros, tratamiento de valores nulos y normalización de fechas a UTC.
-- **Carga:** Almacenamiento de los datos procesados en PostgreSQL mediante operaciones idempotentes para evitar duplicados.
-- **Entorno:** Organización del pipeline en módulos independientes y gestión del entorno de base de datos mediante Docker Compose.
+**Ingeniería de datos**
 
-El núcleo ETL está operativo y actualmente estoy ampliando el proyecto con nuevas funcionalidades.
+- Extracción de precios de la electricidad mediante la API REST pública de Red Eléctrica de España, con intervalos de fechas configurables.
+- Transformación y validación de datos JSON con pandas, descarte de registros no válidos y normalización de marcas temporales a UTC.
+- Implementación de cargas idempotentes en PostgreSQL mediante restricciones de unicidad y operaciones `ON CONFLICT` para evitar registros duplicados.
+- Registro del estado, duración, filas procesadas y errores de cada ejecución mediante una tabla de auditoría.
+- Gestión de los entornos de PostgreSQL y pgAdmin mediante Docker Compose.
+
+**Desarrollo backend**
+
+- Desarrollo de un backend en Python con FastAPI.
+- Implementación de consultas de usuarios y verificación de contraseñas mediante hashes.
+- Generación de tokens de acceso JWT con identificador de usuario, rol y tiempo de expiración configurable.
 
 📌 [Explorar repositorio](https://github.com/edufz17/PipelineETL) | [Roadmap del proyecto](https://github.com/edufz17/PipelineETL/blob/main/ROADMAP.md)
 
@@ -42,16 +47,16 @@ El núcleo ETL está operativo y actualmente estoy ampliando el proyecto con nue
 | Categoría | Tecnologías |
 | --- | --- |
 | **Lenguajes** | Python, SQL, Java |
-| **Ingeniería de datos** | Pandas, NumPy, ETL, Transformación y Validación de Datos |
+| **Ingeniería de datos** | pandas, NumPy, ETL, transformación y validación de datos |
+| **Backend y APIs** | FastAPI, APIs REST, JWT, Postman |
 | **Bases de datos** | PostgreSQL, MySQL, MongoDB |
-| **Herramientas y entornos** | Docker, Docker Compose, Git, GitHub, Linux |
-| **APIs y Backend** | REST APIs, FastAPI, Postman, Spring Boot |
+| **Infraestructura y herramientas** | Docker, Docker Compose, Git, GitHub, Linux |
 
 ---
 
-### 🎯 Objetivo actual
+### 🎯 Disponibilidad para prácticas
 
-Actualmente busco una empresa donde realizar mis **500 horas de prácticas curriculares (FCT) a partir de febrero de 2027**, preferiblemente en áreas relacionadas con ingeniería de datos, integración de sistemas o automatización con Python.
+Busco realizar mis **500 horas de prácticas curriculares (FCT) a partir de febrero de 2027**, preferentemente en equipos de ingeniería de datos, desarrollo backend con Python o automatización de procesos.
 
 Tengo disponibilidad para trasladarme y trabajar de forma presencial o híbrida.
 
