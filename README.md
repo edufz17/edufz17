@@ -1,37 +1,42 @@
 # Eduardo Fernández Zarza
 
-🌐 [Versión en español](https://github.com/edufz17/edufz17/blob/main/README.es.md) | 💼 [Portfolio](https://edufz17.github.io/portfolio/)
+**Python Developer | Data Engineering & Backend Development**
 
-**DAM Student | Data Engineering Focus**  
-Python · SQL · ETL · Pandas · PostgreSQL
+Python · SQL · ETL · REST APIs · PostgreSQL · Docker
+
+🌐 [Versión en español](https://github.com/edufz17/edufz17/blob/main/README.es.md) | 💼 [Portfolio](https://edufz17.github.io/portfolio/) | [LinkedIn](https://www.linkedin.com/in/eduardo-fernandez17/)
 
 ---
 
 ### 💻 About Me
 
-I'm a second-year student of **Multiplatform Application Development (DAM)**, currently focusing my education and personal projects on **Data Engineering**.
+I'm a Python developer and a second-year **Multiplatform Application Development (DAM)** student with a particular interest in data engineering, backend development, and service integration.
 
-Alongside my studies, I've been developing practical skills in Python, SQL, and data processing, with a particular interest in building ETL pipelines, integrating APIs, and automating data workflows.
+I enjoy building systems that span the entire data lifecycle, from extraction, validation, and transformation to storage and delivery through APIs. My personal projects focus on developing reliable data pipelines, integrating services, and automating processes with Python.
 
-My previous studies in Mechanical Engineering strengthened my analytical thinking and problem-solving approach, which I now apply to software development and data-related projects.
-
-I'm looking to continue developing my skills in **data engineering, data integration, and automation**, gaining practical experience in professional environments.
+My previous studies in Mechanical Engineering have given me a strong mathematical foundation and an analytical mindset that I apply to problem-solving and software development.
 
 ---
 
 ### 📊 Featured Project
 
-**[REE Energy Prices ETL](https://github.com/edufz17/PipelineETL)**  
-*Personal Data Engineering Project*
+#### [PipelineETL | Spanish Electricity Market](https://github.com/edufz17/PipelineETL)
 
-A modular ETL pipeline built with **Python, Pandas, PostgreSQL, and Docker Compose** to process electricity market data from the Spanish electricity system.
+A modular ETL pipeline built with Python to extract, transform, and store electricity prices from the Spanish electricity market.
 
-- **Extract:** Retrieve electricity market data from Red Eléctrica's public REST API.
-- **Transform:** Clean and validate records, handle missing values, and normalize timestamps to UTC.
-- **Load:** Store processed data in PostgreSQL using idempotent operations to prevent duplicate records.
-- **Environment:** Organize the pipeline into independent modules and manage the database environment with Docker Compose.
+**Data Engineering**
 
-The core ETL pipeline is functional and is being expanded with additional features.
+- Extract electricity prices from Red Eléctrica de España's public REST API using configurable date ranges.
+- Transform and validate JSON data with pandas, discard invalid records, and normalize timestamps to UTC.
+- Implement idempotent data loading in PostgreSQL using unique constraints and `ON CONFLICT` to prevent duplicate records.
+- Track execution status, duration, processed rows, and errors through a dedicated audit table.
+- Manage PostgreSQL and pgAdmin environments with Docker Compose.
+
+**Backend Development**
+
+- Build a Python backend with FastAPI.
+- Implement user lookup and password hash verification.
+- Generate JWT access tokens containing user identity, role, and configurable expiration times.
 
 📌 [Explore the repository](https://github.com/edufz17/PipelineETL) | [Project Roadmap](https://github.com/edufz17/PipelineETL/blob/main/ROADMAP.md)
 
@@ -42,18 +47,18 @@ The core ETL pipeline is functional and is being expanded with additional featur
 | Category | Technologies |
 | --- | --- |
 | **Languages** | Python, SQL, Java |
-| **Data Engineering** | Pandas, NumPy, ETL, Data Transformation & Validation |
+| **Data Engineering** | pandas, NumPy, ETL, Data Transformation & Validation |
+| **Backend & APIs** | FastAPI, REST APIs, JWT, Postman |
 | **Databases** | PostgreSQL, MySQL, MongoDB |
-| **Tools & Environments** | Docker, Docker Compose, Git, GitHub, Linux |
-| **APIs & Backend** | REST APIs, FastAPI, Postman, Spring Boot |
+| **Infrastructure & Tools** | Docker, Docker Compose, Git, GitHub, Linux |
 
 ---
 
-### 🎯 Current Focus
+### 🎯 Internship Availability
 
-I'm currently seeking a **500-hour curricular internship (FCT), starting in February 2027**, preferably in Data Engineering, data integration, or Python-based automation.
+I'm looking for a **500-hour internship (FCT) starting in February 2027** as part of my studies, preferably in data engineering, Python backend development, or process automation.
 
-I'm open to relocation and on-site or hybrid opportunities.
+I'm available to relocate to Madrid or its metropolitan area and am open to on-site, hybrid, and remote opportunities.
 
 ---
 
